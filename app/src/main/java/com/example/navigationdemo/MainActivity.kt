@@ -20,9 +20,24 @@ class MainActivity : ComponentActivity() {
         setContent {
             NavigationDemoTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    MainScreen(
+                        modifier = Modifier.padding(innerPadding)
+                    )
                 }
             }
         }
     }
 }
+@Composable
+fun MainScreen(modifier: Modifier = Modifier) {
+}
 
+@Preview(showBackground = true)
+@Composable
+fun MainScreenPreview() {
+    NavigationDemoTheme {
+        Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+            MainScreen(modifier = Modifier.padding(innerPadding))
+        }
+    }
+}
